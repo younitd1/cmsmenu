@@ -1,0 +1,380 @@
+2025-09-01 21:19:45 - Starting installation process
+2025-09-01 21:19:45 - Creating upload directories
+2025-09-01 21:19:45 - Connecting to database
+2025-09-01 21:19:45 - Importing database structure
+2025-09-01 21:19:45 - Found SQL file: database.sql
+2025-09-01 21:19:45 - Executed SQL statement 1
+2025-09-01 21:19:45 - Executed SQL statement 2
+2025-09-01 21:19:45 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-01 21:19:45 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-01 21:19:45 - Executed SQL statement 3
+2025-09-01 21:19:45 - Executed 3 SQL statements
+2025-09-01 21:19:45 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-01 21:20:02 - Starting installation process
+2025-09-01 21:20:02 - Creating upload directories
+2025-09-01 21:20:02 - Connecting to database
+2025-09-01 21:20:02 - Importing database structure
+2025-09-01 21:20:02 - Found SQL file: database.sql
+2025-09-01 21:20:02 - Executed SQL statement 1
+2025-09-01 21:20:02 - Executed SQL statement 2
+2025-09-01 21:20:02 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-01 21:20:02 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-01 21:20:02 - Executed SQL statement 3
+2025-09-01 21:20:02 - Executed 3 SQL statements
+2025-09-01 21:20:02 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-01 21:24:00 - Starting installation process
+2025-09-01 21:24:00 - Creating upload directories
+2025-09-01 21:24:00 - Connecting to database
+2025-09-01 21:24:00 - Importing database structure
+2025-09-01 21:24:00 - Found SQL file: database.sql
+2025-09-01 21:24:00 - Executed SQL statement 1
+2025-09-01 21:24:00 - Executed SQL statement 2
+2025-09-01 21:24:00 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-01 21:24:00 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-01 21:24:00 - Executed SQL statement 3
+2025-09-01 21:24:00 - Executed 3 SQL statements
+2025-09-01 21:24:00 - Installation failed: Required tables not created: users, site_settings, categories, products, modules. Please check your database.sql file.
+2025-09-01 21:26:03 - Starting installation process
+2025-09-01 21:26:03 - Creating upload directories
+2025-09-01 21:26:03 - Connecting to database
+2025-09-01 21:26:03 - Importing database structure
+2025-09-01 21:26:03 - Found SQL file: database.sql
+2025-09-01 21:26:03 - Executed SQL statement 1
+2025-09-01 21:26:03 - Executed SQL statement 2
+2025-09-01 21:26:03 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-01 21:26:03 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-01 21:26:03 - Executed SQL statement 3
+2025-09-01 21:26:03 - Executed 3 SQL statements
+2025-09-01 21:26:03 - Installation failed: Required tables not created: users, site_settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 18:42:25 - Starting installation process
+2025-09-02 18:42:25 - Creating upload directories
+2025-09-02 18:42:25 - Connecting to database
+2025-09-02 18:42:25 - Importing database structure
+2025-09-02 18:42:25 - Found SQL file: database.sql
+2025-09-02 18:42:25 - Executed SQL statement 1
+2025-09-02 18:42:25 - Executed SQL statement 2
+2025-09-02 18:42:25 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 18:42:25 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 18:42:25 - Executed SQL statement 3
+2025-09-02 18:42:25 - Executed 3 SQL statements
+2025-09-02 18:42:25 - Installation failed: Required tables not created: users, site_settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 18:46:22 - Starting installation process
+2025-09-02 18:46:22 - Creating upload directories
+2025-09-02 18:46:22 - Connecting to database
+2025-09-02 18:46:22 - Importing database structure
+2025-09-02 18:46:22 - Found SQL file: database.sql
+2025-09-02 18:46:22 - Executed SQL statement 1
+2025-09-02 18:46:22 - Executed SQL statement 2
+2025-09-02 18:46:22 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 18:46:22 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 18:46:22 - Executed SQL statement 3
+2025-09-02 18:46:22 - Executed 3 SQL statements
+2025-09-02 18:46:22 - Installation failed: Required tables not created: users, site_settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 18:46:25 - Starting installation process
+2025-09-02 18:46:25 - Creating upload directories
+2025-09-02 18:46:25 - Connecting to database
+2025-09-02 18:46:25 - Importing database structure
+2025-09-02 18:46:25 - Found SQL file: database.sql
+2025-09-02 18:46:25 - Executed SQL statement 1
+2025-09-02 18:46:25 - Executed SQL statement 2
+2025-09-02 18:46:25 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 18:46:25 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 18:46:25 - Executed SQL statement 3
+2025-09-02 18:46:25 - Executed 3 SQL statements
+2025-09-02 18:46:25 - Installation failed: Required tables not created: users, site_settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 18:52:29 - Starting installation process
+2025-09-02 18:52:29 - Creating upload directories
+2025-09-02 18:52:29 - Connecting to database
+2025-09-02 18:52:29 - Importing database structure
+2025-09-02 18:52:29 - Found SQL file: database.sql
+2025-09-02 18:52:29 - Executed SQL statement 1
+2025-09-02 18:52:29 - Executed SQL statement 2
+2025-09-02 18:52:29 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 18:52:29 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 18:52:29 - Executed SQL statement 3
+2025-09-02 18:52:29 - Executed 3 SQL statements
+2025-09-02 18:52:29 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 18:52:36 - Starting installation process
+2025-09-02 18:52:36 - Creating upload directories
+2025-09-02 18:52:36 - Connecting to database
+2025-09-02 18:52:36 - Importing database structure
+2025-09-02 18:52:36 - Found SQL file: database.sql
+2025-09-02 18:52:36 - Executed SQL statement 1
+2025-09-02 18:52:36 - Executed SQL statement 2
+2025-09-02 18:52:36 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 18:52:36 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 18:52:36 - Executed SQL statement 3
+2025-09-02 18:52:36 - Executed 3 SQL statements
+2025-09-02 18:52:36 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 18:52:40 - Starting installation process
+2025-09-02 18:52:40 - Creating upload directories
+2025-09-02 18:52:40 - Connecting to database
+2025-09-02 18:52:40 - Importing database structure
+2025-09-02 18:52:40 - Found SQL file: database.sql
+2025-09-02 18:52:40 - Executed SQL statement 1
+2025-09-02 18:52:40 - Executed SQL statement 2
+2025-09-02 18:52:40 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 18:52:40 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 18:52:40 - Executed SQL statement 3
+2025-09-02 18:52:40 - Executed 3 SQL statements
+2025-09-02 18:52:40 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 18:52:49 - Starting installation process
+2025-09-02 18:52:49 - Creating upload directories
+2025-09-02 18:52:49 - Connecting to database
+2025-09-02 18:52:49 - Importing database structure
+2025-09-02 18:52:49 - Found SQL file: database.sql
+2025-09-02 18:52:49 - Executed SQL statement 1
+2025-09-02 18:52:49 - Executed SQL statement 2
+2025-09-02 18:52:49 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 18:52:49 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 18:52:49 - Executed SQL statement 3
+2025-09-02 18:52:49 - Executed 3 SQL statements
+2025-09-02 18:52:49 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 18:52:51 - Starting installation process
+2025-09-02 18:52:51 - Creating upload directories
+2025-09-02 18:52:51 - Connecting to database
+2025-09-02 18:52:51 - Importing database structure
+2025-09-02 18:52:51 - Found SQL file: database.sql
+2025-09-02 18:52:51 - Executed SQL statement 1
+2025-09-02 18:52:51 - Executed SQL statement 2
+2025-09-02 18:52:51 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 18:52:51 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 18:52:51 - Executed SQL statement 3
+2025-09-02 18:52:51 - Executed 3 SQL statements
+2025-09-02 18:52:51 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 18:53:00 - Starting installation process
+2025-09-02 18:53:00 - Creating upload directories
+2025-09-02 18:53:00 - Connecting to database
+2025-09-02 18:53:00 - Importing database structure
+2025-09-02 18:53:00 - Found SQL file: database.sql
+2025-09-02 18:53:00 - Executed SQL statement 1
+2025-09-02 18:53:00 - Executed SQL statement 2
+2025-09-02 18:53:00 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 18:53:00 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 18:53:00 - Executed SQL statement 3
+2025-09-02 18:53:00 - Executed 3 SQL statements
+2025-09-02 18:53:00 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 18:55:33 - Starting installation process
+2025-09-02 18:55:33 - Creating upload directories
+2025-09-02 18:55:33 - Connecting to database
+2025-09-02 18:55:33 - Importing database structure
+2025-09-02 18:55:33 - Found SQL file: database.sql
+2025-09-02 18:55:33 - Executed SQL statement 1
+2025-09-02 18:55:33 - Executed SQL statement 2
+2025-09-02 18:55:33 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 18:55:33 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 18:55:33 - Executed SQL statement 3
+2025-09-02 18:55:33 - Executed 3 SQL statements
+2025-09-02 18:55:33 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 18:55:58 - Starting installation process
+2025-09-02 18:55:58 - Creating upload directories
+2025-09-02 18:55:58 - Connecting to database
+2025-09-02 18:55:58 - Importing database structure
+2025-09-02 18:55:58 - Found SQL file: database.sql
+2025-09-02 18:55:58 - Executed SQL statement 1
+2025-09-02 18:55:58 - Executed SQL statement 2
+2025-09-02 18:55:58 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 18:55:58 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 18:55:58 - Executed SQL statement 3
+2025-09-02 18:55:58 - Executed 3 SQL statements
+2025-09-02 18:55:58 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 19:05:13 - Starting installation process
+2025-09-02 19:05:13 - Creating upload directories
+2025-09-02 19:05:13 - Connecting to database
+2025-09-02 19:05:13 - Importing database structure
+2025-09-02 19:05:13 - Found SQL file: database.sql
+2025-09-02 19:05:13 - Executed SQL statement 1
+2025-09-02 19:05:13 - Executed SQL statement 2
+2025-09-02 19:05:13 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 19:05:13 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 19:05:13 - Executed SQL statement 3
+2025-09-02 19:05:13 - Executed 3 SQL statements
+2025-09-02 19:05:13 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 19:07:53 - Starting installation process
+2025-09-02 19:07:53 - Creating upload directories
+2025-09-02 19:07:53 - Connecting to database
+2025-09-02 19:07:53 - Importing database structure
+2025-09-02 19:07:53 - Found SQL file: database.sql
+2025-09-02 19:07:53 - Executed SQL statement 1
+2025-09-02 19:07:53 - Executed SQL statement 2
+2025-09-02 19:07:53 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.theme_settings' doesn't exist for statement: INSERT INTO `theme_settings` (`full_bg_color`) VALUES ('#1a269b')
+2025-09-02 19:07:53 - SQL Error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'getdmenu_menucms.dashboard_modules' doesn't exist for statement: INSERT INTO `dashboard_modules` (`module_name`, `module_title`, `is_active`, `sort_order`) VALUES
+('visitors_week', 'Weekly Visitors', 1, 1),
+('order_clicks_week', 'Order Now Clicks', 1, 2),
+('product
+2025-09-02 19:07:53 - Executed SQL statement 3
+2025-09-02 19:07:53 - Executed 3 SQL statements
+2025-09-02 19:07:53 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-02 19:18:52 - Starting installation process
+2025-09-02 19:18:52 - Creating upload directories
+2025-09-02 19:18:52 - Connecting to database
+2025-09-02 19:18:52 - Importing database structure
+2025-09-02 19:18:52 - Found SQL file: database.sql
+2025-09-02 19:18:52 - Executed SQL statement 1
+2025-09-02 19:18:52 - Executed SQL statement 2
+2025-09-02 19:18:52 - Executed SQL statement 3
+2025-09-02 19:18:52 - Executed SQL statement 4
+2025-09-02 19:18:52 - Executed 4 SQL statements
+2025-09-02 19:18:52 - Installation failed: Required tables not created: users, settings, categories, products, modules. Please check your database.sql file.
+2025-09-05 08:37:19 - Starting installation process
+2025-09-05 08:37:19 - Creating upload directories
+2025-09-05 08:37:19 - Connecting to database
+2025-09-05 08:37:19 - Importing database structure
+2025-09-05 08:37:19 - Found SQL file: database.sql
+2025-09-05 08:37:19 - Using SQL source: database.sql
+2025-09-05 08:37:19 - SQL content length: 7124 characters
+2025-09-05 08:37:19 - Executing statement 1: CREATE TABLE IF NOT EXISTS `users` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `username` varchar(50...
+2025-09-05 08:37:19 - Statement 1 executed successfully
+2025-09-05 08:37:19 - Executing statement 2: CREATE TABLE IF NOT EXISTS `site_settings` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `setting_key`...
+2025-09-05 08:37:19 - Statement 2 executed successfully
+2025-09-05 08:37:19 - Executing statement 3: CREATE TABLE IF NOT EXISTS `categories` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `title` varchar(...
+2025-09-05 08:37:19 - Statement 3 executed successfully
+2025-09-05 08:37:19 - Executing statement 4: CREATE TABLE IF NOT EXISTS `products` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `category_id` int(...
+2025-09-05 08:37:19 - Statement 4 executed successfully
+2025-09-05 08:37:19 - Executing statement 5: CREATE TABLE IF NOT EXISTS `modules` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `title` varchar(255...
+2025-09-05 08:37:20 - Statement 5 executed successfully
+2025-09-05 08:37:20 - Executing statement 6: CREATE TABLE IF NOT EXISTS `theme_settings` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `full_bg_ima...
+2025-09-05 08:37:20 - Statement 6 executed successfully
+2025-09-05 08:37:20 - Executing statement 7: CREATE TABLE IF NOT EXISTS `dashboard_modules` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `module_n...
+2025-09-05 08:37:20 - Statement 7 executed successfully
+2025-09-05 08:37:20 - Executing statement 8: CREATE TABLE IF NOT EXISTS `visitors` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `ip_address` varch...
+2025-09-05 08:37:20 - Statement 8 executed successfully
+2025-09-05 08:37:20 - Executing statement 9: CREATE TABLE IF NOT EXISTS `click_tracking` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `element_id`...
+2025-09-05 08:37:20 - Statement 9 executed successfully
+2025-09-05 08:37:20 - SQL execution complete. Executed: 9, Failed: 0
+2025-09-05 08:37:20 - Verifying table creation
+2025-09-05 08:37:20 - Found tables in database: categories, click_tracking, dashboard_modules, modules, products, site_settings, theme_settings, users, visitors
+2025-09-05 08:37:20 - Table 'users' exists - OK
+2025-09-05 08:37:20 - Table 'site_settings' exists - OK
+2025-09-05 08:37:20 - Table 'categories' exists - OK
+2025-09-05 08:37:20 - Table 'products' exists - OK
+2025-09-05 08:37:20 - Table 'modules' exists - OK
+2025-09-05 08:37:20 - All required tables verified successfully
+2025-09-05 08:37:20 - Creating admin user
+2025-09-05 08:37:20 - Inserting site settings
+2025-09-05 08:37:20 - Creating sample content
+2025-09-05 08:37:20 - Creating configuration files
+2025-09-05 08:37:20 - Installation completed successfully
+2025-09-05 08:56:52 - Starting installation process
+2025-09-05 08:56:52 - Creating upload directories
+2025-09-05 08:56:52 - Connecting to database
+2025-09-05 08:56:52 - Importing database structure
+2025-09-05 08:56:52 - Found SQL file: database.sql
+2025-09-05 08:56:52 - Using SQL source: database.sql
+2025-09-05 08:56:52 - SQL content length: 7124 characters
+2025-09-05 08:56:52 - Executing statement 1: CREATE TABLE IF NOT EXISTS `users` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `username` varchar(50...
+2025-09-05 08:56:52 - Statement 1 executed successfully
+2025-09-05 08:56:52 - Executing statement 2: CREATE TABLE IF NOT EXISTS `site_settings` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `setting_key`...
+2025-09-05 08:56:52 - Statement 2 executed successfully
+2025-09-05 08:56:52 - Executing statement 3: CREATE TABLE IF NOT EXISTS `categories` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `title` varchar(...
+2025-09-05 08:56:52 - Statement 3 executed successfully
+2025-09-05 08:56:52 - Executing statement 4: CREATE TABLE IF NOT EXISTS `products` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `category_id` int(...
+2025-09-05 08:56:52 - Statement 4 executed successfully
+2025-09-05 08:56:52 - Executing statement 5: CREATE TABLE IF NOT EXISTS `modules` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `title` varchar(255...
+2025-09-05 08:56:52 - Statement 5 executed successfully
+2025-09-05 08:56:52 - Executing statement 6: CREATE TABLE IF NOT EXISTS `theme_settings` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `full_bg_ima...
+2025-09-05 08:56:52 - Statement 6 executed successfully
+2025-09-05 08:56:52 - Executing statement 7: CREATE TABLE IF NOT EXISTS `dashboard_modules` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `module_n...
+2025-09-05 08:56:52 - Statement 7 executed successfully
+2025-09-05 08:56:52 - Executing statement 8: CREATE TABLE IF NOT EXISTS `visitors` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `ip_address` varch...
+2025-09-05 08:56:52 - Statement 8 executed successfully
+2025-09-05 08:56:52 - Executing statement 9: CREATE TABLE IF NOT EXISTS `click_tracking` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `element_id`...
+2025-09-05 08:56:52 - Statement 9 executed successfully
+2025-09-05 08:56:52 - SQL execution complete. Executed: 9, Failed: 0
+2025-09-05 08:56:52 - Verifying table creation
+2025-09-05 08:56:52 - Found tables in database: categories, click_tracking, dashboard_modules, modules, products, site_settings, theme_settings, users, visitors
+2025-09-05 08:56:52 - Table 'users' exists - OK
+2025-09-05 08:56:52 - Table 'site_settings' exists - OK
+2025-09-05 08:56:52 - Table 'categories' exists - OK
+2025-09-05 08:56:52 - Table 'products' exists - OK
+2025-09-05 08:56:52 - Table 'modules' exists - OK
+2025-09-05 08:56:52 - All required tables verified successfully
+2025-09-05 08:56:52 - Creating admin user
+2025-09-05 08:56:53 - Inserting site settings
+2025-09-05 08:56:53 - Creating sample content
+2025-09-05 08:56:53 - Creating configuration files
+2025-09-05 08:56:53 - Installation completed successfully
