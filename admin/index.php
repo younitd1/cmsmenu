@@ -2,10 +2,21 @@
 define('CMS_ADMIN', true);
 session_start();
 
+// Check if system is installed
+if (!file_exists('includes/config.php')) {
+    header('Location: ../install/install.php');
+    exit;
+}
+
 require_once 'includes/config.php';
 require_once 'includes/auth.php';
 require_once 'includes/functions.php';
-require_once 'includes/modules.php';  // This file doesn't exist
+require_once 'includes/modules.php';
+
+// Create default admin if none exists (for initial setup)
+if (!isSystemInstalled()) {
+    createDefaultAdmin();
+}
 
 // If already logged in, redirect to dashboard
 if (Auth::isLoggedIn()) {
@@ -53,10 +64,12 @@ $_SESSION['captcha'] = $captcha_code;
 $themeSettings = CMS::getThemeSettings();
 $loginLogo = $themeSettings['login_logo'] ?? null;
 
-//error show
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
+// Enable error display if in debug mode
+if (defined('DEBUG_MODE') && DEBUG_MODE) {
+    ini_set('display_errors', 1);
+    ini_set('display_startup_errors', 1);
+    error_reporting(E_ALL);
+}
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -250,6 +263,15 @@ error_reporting(E_ALL);
             text-decoration: none;
         }
         
+        .setup-info {
+            background: #e0f2fe;
+            color: #0277bd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #b3e5fc;
+        }
+        
         @media (max-width: 768px) {
             body {
                 padding: 10px;
@@ -293,6 +315,16 @@ error_reporting(E_ALL);
         <!-- Login Form -->
         <div class="login-form">
             <h2 class="form-title">Welcome Back</h2>
+            
+            <?php if (!isSystemInstalled()): ?>
+                <div class="setup-info">
+                    <strong>First Time Setup:</strong><br>
+                    Default login credentials have been created:<br>
+                    Username: <strong>admin</strong><br>
+                    Password: <strong>admin123</strong><br>
+                    <small>Please change these after first login!</small>
+                </div>
+            <?php endif; ?>
             
             <?php if ($error): ?>
                 <div class="alert alert-danger">
