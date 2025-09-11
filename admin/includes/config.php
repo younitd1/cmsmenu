@@ -1,7 +1,6 @@
 <?php
-// Prevent direct access
 if (!defined('CMS_ADMIN')) {
-    die('Access denied');
+    die('Direct access not allowed');
 }
 
 // Database Configuration
@@ -11,77 +10,194 @@ define('DB_USER', 'getdmenu_ydmultim');
 define('DB_PASS', '1921680@Gdm809');
 define('DB_CHARSET', 'utf8mb4');
 
-// Security Configuration
-define('ADMIN_SESSION_NAME', 'cms_admin_session');
-define('ADMIN_COOKIE_LIFETIME', 3600 * 24 * 7);
-define('LOGIN_ATTEMPTS_LIMIT', 5);
-define('LOGIN_LOCKOUT_TIME', 900);
-
 // File Upload Configuration
-define('MAX_UPLOAD_SIZE', 10 * 1024 * 1024);
-define('ALLOWED_IMAGE_TYPES', 'jpg,jpeg,png,gif,webp');
-define('ALLOWED_FILE_TYPES', 'jpg,jpeg,png,gif,webp,pdf,doc,docx,txt');
+define('UPLOAD_PATH', dirname(dirname(dirname(__FILE__))) . '/uploads/');
+define('UPLOAD_URL', '/cms_project/uploads/');
+define('MAX_FILE_SIZE', 10 * 1024 * 1024); // 10MB
 
-// Path Configuration
-define('ADMIN_PATH', dirname(__DIR__));
-define('ROOT_PATH', dirname(ADMIN_PATH));
-define('UPLOADS_PATH', ROOT_PATH . '/uploads');
-define('CACHE_PATH', ROOT_PATH . '/cache');
-define('LOGS_PATH', ROOT_PATH . '/logs');
+// Admin Configuration
+define('ADMIN_PATH', dirname(dirname(__FILE__)) . '/');
+define('ADMIN_URL', '/cms_project/admin/');
+define('ROOT_PATH', dirname(dirname(dirname(__FILE__))) . '/');
+define('ROOT_URL', '/cms_project/');
 
-// URL Configuration
-$protocol = isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on' ? 'https' : 'http';
-$host = $_SERVER['HTTP_HOST'];
-$script_dir = dirname(dirname($_SERVER['SCRIPT_NAME']));
-if ($script_dir === '/' || $script_dir === '\\') $script_dir = '';
-define('BASE_URL', $protocol . '://' . $host . $script_dir);
-define('ADMIN_URL', BASE_URL . '/admin');
-define('UPLOADS_URL', BASE_URL . '/uploads');
+// Security Configuration
+define('SESSION_TIMEOUT', 3600); // 1 hour
+define('MAX_LOGIN_ATTEMPTS', 5);
+define('LOCKOUT_TIME', 900); // 15 minutes
 
-// System Configuration
-define('CMS_VERSION', '1.0.0');
-define('DEBUG_MODE', false);
-define('TIMEZONE', 'UTC');
-
-// Database Connection
-try {
-    $dsn = 'mysql:host=' . DB_HOST . ';dbname=' . DB_NAME . ';charset=' . DB_CHARSET;
-    $options = [
-        PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
-        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-        PDO::ATTR_EMULATE_PREPARES   => false,
-        PDO::MYSQL_ATTR_INIT_COMMAND => 'SET NAMES ' . DB_CHARSET
-    ];
-    
-    $pdo = new PDO($dsn, DB_USER, DB_PASS, $options);
-    $pdo->exec('SET time_zone = "+00:00"');
-    
-} catch (PDOException $e) {
-    if (DEBUG_MODE) {
-        die('Database connection failed: ' . $e->getMessage());
-    } else {
-        die('Database connection failed. Please check your configuration.');
-    }
-}
+// Debug mode (set to false in production)
+define('DEBUG_MODE', true);
 
 // Error reporting
 if (DEBUG_MODE) {
-    error_reporting(E_ALL);
     ini_set('display_errors', 1);
+    ini_set('display_startup_errors', 1);
+    error_reporting(E_ALL);
 } else {
-    error_reporting(0);
     ini_set('display_errors', 0);
+    error_reporting(0);
 }
 
-date_default_timezone_set(TIMEZONE);
+// Database Connection Class
+class Database {
+    private static $instance = null;
+    private $connection;
+    
+    private function __construct() {
+        try {
+            $dsn = "mysql:host=" . DB_HOST . ";dbname=" . DB_NAME . ";charset=" . DB_CHARSET;
+            $this->connection = new PDO($dsn, DB_USER, DB_PASS, [
+                PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+                PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+                PDO::ATTR_EMULATE_PREPARES => false
+            ]);
+        } catch (PDOException $e) {
+            if (DEBUG_MODE) {
+                die("Connection failed: " . $e->getMessage());
+            } else {
+                die("Database connection failed. Please try again later.");
+            }
+        }
+    }
+    
+    public static function getInstance() {
+        if (self::$instance === null) {
+            self::$instance = new self();
+        }
+        return self::$instance;
+    }
+    
+    public function getConnection() {
+        return $this->connection;
+    }
+    
+    public function query($sql, $params = []) {
+        try {
+            $stmt = $this->connection->prepare($sql);
+            $stmt->execute($params);
+            return $stmt;
+        } catch (PDOException $e) {
+            if (DEBUG_MODE) {
+                throw new Exception("Query failed: " . $e->getMessage() . " SQL: " . $sql);
+            } else {
+                throw new Exception("Database query failed");
+            }
+        }
+    }
+    
+    public function fetchAll($sql, $params = []) {
+        return $this->query($sql, $params)->fetchAll();
+    }
+    
+    public function fetch($sql, $params = []) {
+        return $this->query($sql, $params)->fetch();
+    }
+    
+    public function execute($sql, $params = []) {
+        return $this->query($sql, $params)->rowCount();
+    }
+    
+    public function lastInsertId() {
+        return $this->connection->lastInsertId();
+    }
+}
 
-// Session configuration
-ini_set('session.cookie_httponly', 1);
-ini_set('session.cookie_secure', isset($_SERVER['HTTPS']));
-ini_set('session.use_strict_mode', 1);
-ini_set('session.name', ADMIN_SESSION_NAME);
+// CMS Core Class
+class CMS {
+    private static $settings = null;
+    
+    public static function getSetting($key, $default = null) {
+        if (self::$settings === null) {
+            self::loadSettings();
+        }
+        return self::$settings[$key] ?? $default;
+    }
+    
+    public static function getSettings() {
+        if (self::$settings === null) {
+            self::loadSettings();
+        }
+        return self::$settings;
+    }
+    
+    private static function loadSettings() {
+        try {
+            $db = Database::getInstance();
+            $stmt = $db->query("SELECT setting_key, setting_value FROM site_settings");
+            self::$settings = [];
+            while ($row = $stmt->fetch()) {
+                self::$settings[$row['setting_key']] = $row['setting_value'];
+            }
+        } catch (Exception $e) {
+            self::$settings = [
+                'site_name' => 'CMS Admin',
+                'site_email' => 'admin@localhost'
+            ];
+        }
+    }
+    
+    public static function getThemeSettings() {
+        try {
+            $db = Database::getInstance();
+            $result = $db->fetch("SELECT * FROM theme_settings ORDER BY id DESC LIMIT 1");
+            return $result ?: [];
+        } catch (Exception $e) {
+            return [];
+        }
+    }
+    
+    public static function setSetting($key, $value) {
+        try {
+            $db = Database::getInstance();
+            $db->query(
+                "INSERT INTO site_settings (setting_key, setting_value) VALUES (?, ?) 
+                 ON DUPLICATE KEY UPDATE setting_value = VALUES(setting_value)",
+                [$key, $value]
+            );
+            // Update cached settings
+            if (self::$settings !== null) {
+                self::$settings[$key] = $value;
+            }
+            return true;
+        } catch (Exception $e) {
+            return false;
+        }
+    }
+    
+    public static function sanitize($input) {
+        if (is_array($input)) {
+            foreach ($input as $key => $value) {
+                $input[$key] = self::sanitize($value);
+            }
+            return $input;
+        }
+        return htmlspecialchars(trim($input), ENT_QUOTES, 'UTF-8');
+    }
+    
+    public static function generateSlug($text) {
+        $text = strtolower($text);
+        $text = preg_replace('/[^a-z0-9\s-]/', '', $text);
+        $text = preg_replace('/[\s-]+/', '-', $text);
+        return trim($text, '-');
+    }
+}
 
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
+// Create upload directories if they don't exist
+$uploadDirs = [
+    UPLOAD_PATH,
+    UPLOAD_PATH . 'products/',
+    UPLOAD_PATH . 'categories/',
+    UPLOAD_PATH . 'modules/',
+    UPLOAD_PATH . 'theme/',
+    UPLOAD_PATH . 'galleries/',
+    ROOT_PATH . 'cache/',
+    ROOT_PATH . 'logs/'
+];
+
+foreach ($uploadDirs as $dir) {
+    if (!is_dir($dir)) {
+        mkdir($dir, 0755, true);
+    }
 }
 ?>
